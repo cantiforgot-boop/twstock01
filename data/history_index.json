@@ -1,8 +1,19 @@
 [
   {
-    "filename": "market_compass_report_20261221.md",
-    "date": "2026/12/21",
-    "raw_date": "20261221",
+    "filename": "chip_horse_screener_20261218.csv",
+    "date": "2026/12/18",
+    "raw_date": "20261218",
+    "strategy": "黑馬籌碼雷達",
+    "strategy_type": "chip_horse",
+    "count": 10,
+    "t5": "N/A",
+    "t10": "N/A",
+    "t20": "N/A"
+  },
+  {
+    "filename": "market_compass_report_20261222.md",
+    "date": "2026/12/22",
+    "raw_date": "20261222",
     "strategy": "總經風向儀",
     "strategy_type": "compass",
     "count": 9,
@@ -11,12 +22,12 @@
     "t20": "N/A"
   },
   {
-    "filename": "chip_horse_screener_20261218.csv",
-    "date": "2026/12/18",
-    "raw_date": "20261218",
-    "strategy": "黑馬籌碼雷達",
-    "strategy_type": "chip_horse",
-    "count": 10,
+    "filename": "market_compass_report_20261221.md",
+    "date": "2026/12/21",
+    "raw_date": "20261221",
+    "strategy": "總經風向儀",
+    "strategy_type": "compass",
+    "count": 9,
     "t5": "N/A",
     "t10": "N/A",
     "t20": "N/A"
