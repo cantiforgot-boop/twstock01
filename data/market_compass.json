@@ -1,16 +1,16 @@
 {
-  "update_date": "2026-12-22",
+  "update_date": "2026-12-23",
   "margin_ratio": 0.0,
   "margin_ratio_date": "N/A",
-  "futures_net_position": -107488,
-  "futures_date": "20261221",
+  "futures_net_position": -105166,
+  "futures_date": "20261222",
   "ndc_score": 40,
   "ndc_light": "紅",
   "ndc_date": "202610",
-  "usd_twd": 33.112,
-  "us_10y_yield": 5.011,
-  "tsmc_price": 2195.0,
-  "nvda_price": 134.79,
-  "vix": 17.56,
-  "oil": 84.43
+  "usd_twd": 33.057,
+  "us_10y_yield": 5.028,
+  "tsmc_price": 2145.0,
+  "nvda_price": 139.8,
+  "vix": 15.87,
+  "oil": 81.42
 }
